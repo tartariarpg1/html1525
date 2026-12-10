@@ -1,0 +1,758 @@
+/**
+ * Estilos ÉPICOS SUTILES para Thaloria-Global.com
+ * Efectos de color y brillo sin romper el diseño original
+ */
+
+/* ============================================
+   EFECTOS DE SANGRE Y COMBATE (SUTILES)
+   ============================================ */
+
+@keyframes bloodDrip {
+    0% {
+        transform: translateY(-10px) rotate(0deg);
+        opacity: 0.6;
+    }
+    50% {
+        opacity: 0.8;
+    }
+    100% {
+        transform: translateY(20px) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes epicGlow {
+    0%, 100% {
+        box-shadow: 
+            0 0 5px rgba(139, 0, 0, 0.4),
+            0 0 10px rgba(255, 0, 0, 0.3);
+    }
+    50% {
+        box-shadow: 
+            0 0 10px rgba(139, 0, 0, 0.6),
+            0 0 20px rgba(255, 0, 0, 0.4);
+    }
+}
+
+@keyframes epicPulse {
+    0%, 100% {
+        transform: scale(1);
+        filter: brightness(1);
+    }
+    50% {
+        transform: scale(1.02);
+        filter: brightness(1.1);
+    }
+}
+
+/* ============================================
+   MENÚ ÉPICO (SOLO EN HOVER)
+   ============================================ */
+
+.menuitem {
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+/* Efecto sutil solo en hover */
+.menuitem:hover {
+    filter: drop-shadow(0 0 8px rgba(255, 0, 0, 0.4));
+}
+
+/* Botones del menú - efecto sutil */
+.MenuButton {
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.MenuButton:hover {
+    filter: drop-shadow(0 0 10px rgba(255, 0, 0, 0.5)) 
+            brightness(1.05);
+    transform: translateY(-1px);
+}
+
+/* Efecto sutil en iconos del menú */
+.menuitem:hover .Icon {
+    filter: 
+        drop-shadow(0 0 5px rgba(255, 0, 0, 0.5))
+        brightness(1.1);
+}
+
+/* Labels del menú con efecto sutil */
+.menuitem:hover .Label {
+    filter: 
+        drop-shadow(0 0 5px rgba(255, 215, 0, 0.6))
+        drop-shadow(0 0 10px rgba(255, 0, 0, 0.4));
+}
+
+/* Luces del menú - efecto sutil */
+.menuitem:hover .Lights {
+    filter: brightness(1.2) drop-shadow(0 0 5px rgba(255, 0, 0, 0.5));
+}
+
+/* Submenú épico - solo hover */
+.Submenuitem {
+    position: relative;
+    transition: all 0.3s ease;
+    border-left: 2px solid transparent;
+}
+
+.Submenuitem::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 0;
+    background: linear-gradient(90deg, rgba(139, 0, 0, 0.3), transparent);
+    transition: width 0.3s ease;
+    pointer-events: none;
+}
+
+.Submenuitem:hover::before {
+    width: 100%;
+}
+
+.Submenuitem:hover {
+    background: linear-gradient(90deg, 
+        rgba(139, 0, 0, 0.15) 0%, 
+        rgba(255, 0, 0, 0.08) 50%, 
+        transparent 100%) !important;
+    border-left-color: rgba(139, 0, 0, 0.5);
+    transform: translateX(3px);
+    color: #ffd700 !important;
+    text-shadow: 
+        0 0 3px rgba(255, 215, 0, 0.6),
+        0 0 6px rgba(255, 0, 0, 0.4);
+}
+
+/* ============================================
+   CAJAS Y CONTENEDORES (SUTILES)
+   ============================================ */
+
+.Box {
+    position: relative;
+}
+
+/* Borde épico solo en hover */
+.Box:hover::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(45deg, 
+        rgba(139, 0, 0, 0.3), 
+        rgba(255, 0, 0, 0.2), 
+        rgba(139, 0, 0, 0.3));
+    background-size: 200% 200%;
+    border-radius: 4px;
+    z-index: -1;
+    animation: borderGlowEpic 3s ease infinite;
+    opacity: 0.6;
+}
+
+@keyframes borderGlowEpic {
+    0%, 100% { 
+        background-position: 0% 50%;
+    }
+    50% { 
+        background-position: 100% 50%;
+    }
+}
+
+/* Títulos épicos - sutil */
+.Title, .BorderTitleText {
+    position: relative;
+    transition: text-shadow 0.3s ease;
+}
+
+.Title:hover, .BorderTitleText:hover {
+    text-shadow: 
+        0 0 5px rgba(255, 215, 0, 0.6),
+        0 0 10px rgba(255, 0, 0, 0.4);
+}
+
+/* ============================================
+   BOTONES ÉPICOS (SUTILES)
+   ============================================ */
+
+.MediumButtonBackground, .Button {
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.MediumButtonBackground:hover, .Button:hover {
+    filter: 
+        drop-shadow(0 0 8px rgba(255, 0, 0, 0.5))
+        drop-shadow(0 0 15px rgba(255, 215, 0, 0.3))
+        brightness(1.1);
+    transform: translateY(-1px) scale(1.02);
+}
+
+/* ============================================
+   PARTÍCULAS DE SANGRE (SUTILES)
+   ============================================ */
+
+.blood-particle {
+    position: fixed;
+    width: 3px;
+    height: 3px;
+    background: radial-gradient(circle, rgba(139, 0, 0, 0.6) 0%, rgba(255, 0, 0, 0.4) 50%, transparent 100%);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 9996;
+    animation: bloodDrip 4s ease-in-out infinite;
+    box-shadow: 0 0 3px rgba(255, 0, 0, 0.5);
+}
+
+/* ============================================
+   EFECTOS EN TABLAS (SUTILES)
+   ============================================ */
+
+.TableContent tr {
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.TableContent tr:hover {
+    background: linear-gradient(90deg, 
+        rgba(139, 0, 0, 0.1) 0%, 
+        rgba(255, 0, 0, 0.05) 50%, 
+        transparent 100%) !important;
+    box-shadow: 
+        inset 0 0 10px rgba(139, 0, 0, 0.2);
+    transform: translateX(2px);
+}
+
+.TableContent tr:hover td {
+    color: #ffd700 !important;
+    text-shadow: 
+        0 0 3px rgba(255, 215, 0, 0.5);
+}
+
+/* ============================================
+   LINKS ÉPICOS (SUTILES)
+   ============================================ */
+
+a {
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+a::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: linear-gradient(90deg, rgba(139, 0, 0, 0.8), rgba(255, 0, 0, 0.6), rgba(255, 215, 0, 0.4));
+    transition: width 0.3s ease;
+    box-shadow: 0 0 5px rgba(255, 0, 0, 0.5);
+}
+
+a:hover::after {
+    width: 100%;
+}
+
+a:hover {
+    color: #ffd700 !important;
+    text-shadow: 
+        0 0 3px rgba(255, 215, 0, 0.5),
+        0 0 6px rgba(255, 0, 0, 0.3);
+}
+
+/* ============================================
+   INFO BAR ÉPICO (SUTIL)
+   ============================================ */
+
+.InfoBar {
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.InfoBar:hover {
+    border: 1px solid rgba(139, 0, 0, 0.4);
+    box-shadow: 
+        0 0 5px rgba(139, 0, 0, 0.3),
+        inset 0 0 10px rgba(139, 0, 0, 0.1);
+}
+
+.InfoBarLinks:hover {
+    color: #ffd700 !important;
+    text-shadow: 
+        0 0 3px rgba(255, 215, 0, 0.5);
+}
+
+/* ============================================
+   SCROLLBAR ÉPICO
+   ============================================ */
+
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(20, 20, 20, 0.8);
+    border: 1px solid rgba(139, 0, 0, 0.2);
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, 
+        rgba(139, 0, 0, 0.8) 0%, 
+        rgba(255, 0, 0, 0.6) 50%, 
+        rgba(139, 0, 0, 0.8) 100%);
+    border-radius: 6px;
+    border: 1px solid rgba(255, 215, 0, 0.2);
+    box-shadow: 
+        0 0 5px rgba(255, 0, 0, 0.4);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, 
+        rgba(255, 0, 0, 0.9) 0%, 
+        rgba(255, 69, 0, 0.7) 50%, 
+        rgba(255, 0, 0, 0.9) 100%);
+    box-shadow: 
+        0 0 10px rgba(255, 0, 0, 0.6);
+}
+
+/* ============================================
+   EFECTOS ESPECIALES
+   ============================================ */
+
+.epic-glow {
+    animation: epicGlow 2s ease-in-out infinite;
+}
+
+.epic-pulse {
+    animation: epicPulse 1.5s ease-in-out infinite;
+}
+
+/* Ocultar logo de Tibia que interrumpe */
+#LogoLink {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+}
+
+/* ============================================
+   SCROLLBAR ÉPICO PERSONALIZADO
+   ============================================ */
+::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(10, 0, 0, 0.8);
+    border-left: 1px solid rgba(139, 0, 0, 0.3);
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, 
+        #8b0000 0%, 
+        #cc0000 50%, 
+        #8b0000 100%);
+    border: 1px solid rgba(255, 0, 0, 0.5);
+    border-radius: 6px;
+    box-shadow: 
+        0 0 5px rgba(255, 0, 0, 0.5),
+        inset 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, 
+        #cc0000 0%, 
+        #ff0000 50%, 
+        #cc0000 100%);
+    box-shadow: 
+        0 0 10px rgba(255, 0, 0, 0.8),
+        inset 0 0 5px rgba(255, 0, 0, 0.2);
+}
+
+/* Firefox scrollbar */
+* {
+    scrollbar-width: thin;
+    scrollbar-color: #8b0000 rgba(10, 0, 0, 0.8);
+}
+
+/* ============================================
+   EFECTOS EN CAJAS DE CONTENIDO
+   ============================================ */
+.BoxContent,
+.TableContainer {
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.BoxContent::before,
+.TableContainer::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(45deg, 
+        rgba(139, 0, 0, 0.1), 
+        rgba(255, 0, 0, 0.05), 
+        rgba(139, 0, 0, 0.1));
+    border-radius: 2px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.BoxContent:hover::before,
+.TableContainer:hover::before {
+    opacity: 1;
+}
+
+.BoxContent:hover,
+.TableContainer:hover {
+    filter: drop-shadow(0 0 8px rgba(139, 0, 0, 0.3));
+}
+
+/* ============================================
+   ANIMACIONES DE ENTRADA (FADE-IN)
+   ============================================ */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.BoxContent,
+.TableContainer,
+.menuitem {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+/* ============================================
+   EFECTOS EN ENLACES
+   ============================================ */
+a:not(.MenuButton):not(.Button):not(.MediumButtonText):not(.BigButtonText) {
+    color: #d4a574;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+a:not(.MenuButton):not(.Button):not(.MediumButtonText):not(.BigButtonText):hover {
+    color: #ffd700;
+    text-shadow: 
+        0 0 5px rgba(255, 215, 0, 0.8),
+        0 0 10px rgba(255, 0, 0, 0.4);
+}
+
+a:not(.MenuButton):not(.Button):not(.MediumButtonText):not(.BigButtonText)::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, 
+        rgba(255, 215, 0, 0.8), 
+        rgba(255, 0, 0, 0.6));
+    transition: width 0.3s ease;
+}
+
+a:not(.MenuButton):not(.Button):not(.MediumButtonText):not(.BigButtonText):hover::after {
+    width: 100%;
+}
+
+/* ============================================
+   EFECTOS EN TABLAS
+   ============================================ */
+.TableContainer .Table1,
+.TableContainer .Table2,
+.TableContainer .Table3 {
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.TableContainer tr:hover {
+    background: rgba(139, 0, 0, 0.05) !important;
+    transition: background 0.3s ease;
+}
+
+/* ============================================
+   EFECTOS EN IMÁGENES
+   ============================================ */
+img:not(.Icon):not(.Label):not(.light_lu):not(.light_ld):not(.light_ru) {
+    transition: all 0.3s ease;
+}
+
+img:not(.Icon):not(.Label):not(.light_lu):not(.light_ld):not(.light_ru):hover {
+    filter: 
+        drop-shadow(0 0 8px rgba(255, 0, 0, 0.4))
+        brightness(1.1);
+    transform: scale(1.02);
+}
+
+/* ============================================
+   MEJORAS EN CAJA DE LOGIN
+   ============================================ */
+#Loginbox {
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+#Loginbox::before {
+    content: '';
+    position: absolute;
+    top: -3px;
+    left: -3px;
+    right: -3px;
+    bottom: -3px;
+    background: linear-gradient(45deg, 
+        rgba(139, 0, 0, 0.2), 
+        rgba(255, 0, 0, 0.1), 
+        rgba(139, 0, 0, 0.2));
+    border-radius: 3px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: -1;
+    pointer-events: none;
+}
+
+#Loginbox:hover::before {
+    opacity: 1;
+}
+
+#Loginbox:hover {
+    filter: drop-shadow(0 0 10px rgba(139, 0, 0, 0.4));
+}
+
+/* ============================================
+   SCROLL SUAVE
+   ============================================ */
+html {
+    scroll-behavior: smooth;
+}
+
+/* ============================================
+   PARTÍCULAS DEL CURSOR (OPTIMIZADO)
+   ============================================ */
+.epic-cursor-particle {
+    will-change: transform, opacity;
+    transform: translateZ(0);
+}
+
+/* ============================================
+   NOTIFICACIONES TOAST
+   ============================================ */
+.epic-toast {
+    will-change: transform, opacity;
+    transform: translateZ(0);
+}
+
+.epic-toast-success {
+    border-color: rgba(0, 255, 0, 0.6);
+    box-shadow: 0 0 15px rgba(0, 255, 0, 0.5);
+}
+
+.epic-toast-error {
+    border-color: rgba(255, 0, 0, 0.8);
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.7);
+}
+
+.epic-toast-warning {
+    border-color: rgba(255, 165, 0, 0.6);
+    box-shadow: 0 0 15px rgba(255, 165, 0, 0.5);
+}
+
+/* ============================================
+   TOOLTIPS ÉPICOS
+   ============================================ */
+.epic-tooltip {
+    will-change: transform, opacity;
+    transform: translateZ(0);
+}
+
+/* ============================================
+   EFECTOS EN LOGO (OPTIMIZADO)
+   ============================================ */
+#TibiaLogoArtworkTop {
+    will-change: transform, filter;
+    transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+/* ============================================
+   LOADING SPINNER ÉPICO
+   ============================================ */
+#epic-loading-spinner {
+    will-change: transform;
+    transform: translateZ(0);
+}
+
+/* ============================================
+   OPTIMIZACIONES DE RENDIMIENTO
+   ============================================ */
+.BoxContent,
+.TableContainer,
+.menuitem,
+.MenuButton,
+.Submenuitem {
+    will-change: transform, filter;
+    transform: translateZ(0);
+    backface-visibility: hidden;
+    perspective: 1000px;
+}
+
+/* Desactivar will-change después de animación */
+.BoxContent:not(:hover),
+.TableContainer:not(:hover),
+.menuitem:not(:hover) {
+    will-change: auto;
+}
+
+/* GPU acceleration para animaciones */
+@keyframes epic-spin {
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+/* Lazy loading para imágenes */
+img[loading="lazy"] {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+img[loading="lazy"].loaded {
+    opacity: 1;
+}
+
+/* Contenedores con contain para mejor rendimiento */
+.BoxContent,
+.TableContainer {
+    contain: layout style paint;
+}
+
+/* Estilos Épicos para Botones Login y Download */
+#LoginButton, 
+#LoginButton .Button {
+    position: relative !important;
+    transition: all 0.3s ease !important;
+    filter: 
+        drop-shadow(0 0 8px rgba(255, 0, 0, 0.6))
+        drop-shadow(0 0 15px rgba(139, 0, 0, 0.4))
+        brightness(1.05) !important;
+}
+
+#LoginButton:hover,
+#LoginButton .Button:hover {
+    filter: 
+        drop-shadow(0 0 12px rgba(255, 0, 0, 0.8))
+        drop-shadow(0 0 20px rgba(255, 0, 0, 0.6))
+        drop-shadow(0 0 30px rgba(255, 215, 0, 0.3))
+        brightness(1.15) !important;
+    transform: translateY(-2px) scale(1.02) !important;
+}
+
+#LoginButton #ButtonText {
+    filter: 
+        drop-shadow(0 0 5px rgba(255, 215, 0, 0.8))
+        drop-shadow(0 0 10px rgba(255, 0, 0, 0.5)) !important;
+    transition: all 0.3s ease !important;
+}
+
+#LoginButton:hover #ButtonText {
+    filter: 
+        drop-shadow(0 0 8px rgba(255, 215, 0, 1))
+        drop-shadow(0 0 15px rgba(255, 0, 0, 0.7))
+        drop-shadow(0 0 20px rgba(255, 215, 0, 0.5)) !important;
+}
+
+/* Botón Download específico */
+#DownloadBox .MediumButtonBackground {
+    position: relative !important;
+    transition: all 0.3s ease !important;
+    filter: 
+        drop-shadow(0 0 8px rgba(255, 0, 0, 0.6))
+        drop-shadow(0 0 15px rgba(139, 0, 0, 0.4))
+        brightness(1.05) !important;
+}
+
+#DownloadBox .MediumButtonBackground:hover {
+    filter: 
+        drop-shadow(0 0 12px rgba(255, 0, 0, 0.8))
+        drop-shadow(0 0 20px rgba(255, 0, 0, 0.6))
+        drop-shadow(0 0 30px rgba(255, 215, 0, 0.3))
+        brightness(1.15) !important;
+    transform: translateY(-2px) scale(1.02) !important;
+}
+
+#DownloadBox .MediumButtonText {
+    filter: 
+        drop-shadow(0 0 5px rgba(255, 215, 0, 0.8))
+        drop-shadow(0 0 10px rgba(255, 0, 0, 0.5)) !important;
+    transition: all 0.3s ease !important;
+}
+
+#DownloadBox .MediumButtonBackground:hover .MediumButtonText {
+    filter: 
+        drop-shadow(0 0 8px rgba(255, 215, 0, 1))
+        drop-shadow(0 0 15px rgba(255, 0, 0, 0.7))
+        drop-shadow(0 0 20px rgba(255, 215, 0, 0.5)) !important;
+}
+
+/* Efecto de pulso al hacer clic */
+@keyframes epicButtonPulse {
+    0%, 100% {
+        filter: 
+            drop-shadow(0 0 8px rgba(255, 0, 0, 0.6))
+            drop-shadow(0 0 15px rgba(139, 0, 0, 0.4))
+            brightness(1.05);
+    }
+    50% {
+        filter: 
+            drop-shadow(0 0 15px rgba(255, 0, 0, 0.9))
+            drop-shadow(0 0 25px rgba(255, 0, 0, 0.6))
+            brightness(1.2);
+    }
+}
+
+#LoginButton:active,
+.MediumButtonBackground:active {
+    animation: epicButtonPulse 0.3s ease !important;
+    transform: translateY(1px) scale(0.98) !important;
+}
+
+#LanguageSelector a {
+    text-decoration: none !important;
+    display: inline-block;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+#LanguageSelector a:hover {
+    transform: scale(1.15) !important;
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.8) !important;
+}
+
+#LanguageSelector a span:first-child {
+    filter: drop-shadow(0 0 3px rgba(255, 215, 0, 0.6));
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .menuitem:hover .Label {
+        filter: drop-shadow(0 0 3px rgba(255, 215, 0, 0.4));
+    }
+    
+    .Submenuitem:hover {
+        transform: translateX(1px);
+    }
+}

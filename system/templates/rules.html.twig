@@ -1,0 +1,761 @@
+<div class="BoxContent" style="background-image:url({{ template_path }}/images/global/content/scroll.gif);">
+    <div style="text-align: -webkit-center !important;">
+        <table>
+            <tbody>
+                <tr>
+                    <td><img src="{{ template_path }}/images/global/content/headline-bracer-left.gif"></td>
+                    <td>
+                        <form action="#" method="get" id="language-form"><br>
+                            <label for="language-select"></label>
+                            <select name="option" id="option-select" onchange="changeOption()">
+                                <option value="1">EN - English</option>
+                                <option value="2">ES - Español</option>
+                                <option value="3">PT-BR - Português</option>
+                            </select>
+                        </form>
+                    </td>
+                    <td><img src="{{ template_path }}/images/global/content/headline-bracer-right.gif"></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div id="content1">
+        <div class="BoxContent" style="background-image:url({{ template_path }}/images/global/content/scroll.gif);">
+	<div class="TableContainer">
+		<div class="CaptionContainer">
+			<div class="CaptionInnerContainer">
+				<span class="CaptionEdgeLeftTop" style="background-image:url({{ template_path }}/images/global/content/box-frame-edge.gif);"></span>
+				<span class="CaptionEdgeRightTop" style="background-image:url({{ template_path }}/images/global/content/box-frame-edge.gif);"></span>
+				<span class="CaptionBorderTop" style="background-image:url({{ template_path }}/images/global/content/table-headline-border.gif);"></span>
+				<span class="CaptionVerticalLeft" style="background-image:url({{ template_path }}/images/global/content/box-frame-vertical.gif);"></span>
+				<div class="Text">Rules</div>
+				<span class="CaptionVerticalRight" style="background-image:url({{ template_path }}/images/global/content/box-frame-vertical.gif);"></span>
+				<span class="CaptionBorderBottom" style="background-image:url({{ template_path }}/images/global/content/table-headline-border.gif);"></span>
+				<span class="CaptionEdgeLeftBottom" style="background-image:url({{ template_path }}/images/global/content/box-frame-edge.gif);"></span>
+				<span class="CaptionEdgeRightBottom" style="background-image:url({{ template_path }}/images/global/content/box-frame-edge.gif);"></span>
+			</div>
+		</div>
+		<table class="Table1" cellpadding="0" cellspacing="0">  <tbody><tr> <td> <div class="InnerTableContainer" style="max-width: unset;"> <table style="width:100%;"><tbody><tr><td>		<h2 style="color: #8b0000; text-shadow: 0 0 5px rgba(255, 0, 0, 0.5);">⚔ Welcome to {{ config['lua']['serverName'] }} ⚔</h2>
+		<p><strong>{{ config['lua']['serverName'] }}</strong> is an online role-playing game in which thousands of players from all over the world meet everyday. In order to ensure that the game is fun for everyone, {{ config['lua']['serverName'] }} expects all players to behave in a reasonable and respectful manner.</p>
+		
+		<h3 style="color: #8b0000; margin-top: 20px;">🩸 Donation System 🩸</h3>
+		<p style="background: rgba(139, 0, 0, 0.1); padding: 15px; border-left: 3px solid #8b0000; border-radius: 5px;">
+			<strong>Important Notice:</strong> Our donation system is a <strong>voluntary contribution</strong> from players who wish to support the server's development and maintenance. We are <strong>not selling</strong> any products or services, and we are <strong>not obligated</strong> to provide anything in return. However, as a gesture of appreciation for your generous support, we offer <strong>gifts and rewards</strong> to those who choose to donate. These gifts are our way of saying thank you for helping us keep the server running and improving. Your donations help us cover server costs, development, and improvements to enhance your gaming experience.
+		</p>
+		
+		<h3 style="color: #8b0000; margin-top: 20px;">⚔ Server Rules ⚔</h3>
+		<p>{{ config['lua']['serverName'] }} reserves the right to stop destructive behaviour in the game, on the official website, in WhatsApp groups, or in any other part of {{ config['lua']['serverName'] }}'s services. Such behaviour includes, but is not limited to, the following offences:<br><br>
+		<table border="0" cellpadding="0" cellspacing="0" width="100%"><tbody><tr><td width="15"></td><td><table border="0" cellpadding="0" cellspacing="2" width="100%">
+		<tbody><tr><td><b>1.</b></td><td><b>Names</b></td></tr>
+		<tr><td></td><td><table border="0" cellpadding="0" cellspacing="3" width="100%">
+		<tbody><tr><td valign="top"><b>a)</b></td><td><b>Offensive Name</b><br>
+		Names that are insulting, racist, sexually related, drug-related, harassing or generally objectionable.
+		</td></tr>
+		<tr><td valign="top"><b>b)</b></td><td><b>Name Containing Forbidden Advertising</b><br>
+		Names that advertise brands, products or services of third parties, content which is not related to the game or trades for real money.
+		</td></tr>
+		<tr><td valign="top"><b>c)</b></td><td><b>Unsuitable Name</b><br>
+		Names that express religious or political views.
+		</td></tr>
+		<tr><td valign="top"><b>d)</b></td><td><b>Name Supporting Rule Violation</b><br>
+		Names that support, incite, announce or imply a violation of the {{ config['lua']['serverName'] }} Rules.
+		</td></tr>
+		</tbody></table></td></tr>
+		<tr><td colspan="2">&nbsp;</td></tr>
+		<tr><td><b>2.</b></td><td><b>Statements</b></td></tr>
+		<tr><td></td><td><table border="0" cellpadding="0" cellspacing="3" width="100%">
+		<tbody><tr><td valign="top"><b>a)</b></td><td><b>Offensive Statement</b><br>
+		Insulting, racist, sexually related, drug-related, harassing or generally objectionable statements.
+		</td></tr>
+		<tr><td valign="top"><b>b)</b></td><td><b>Spamming</b><br>
+		Excessively repeating identical or similar statements or using badly formatted or nonsensical text.
+		</td></tr>
+		<tr><td valign="top"><b>c)</b></td><td><b>Forbidden Advertising</b><br>
+		Advertising brands, products or services of third parties, content which is not related to the game or trades for real money.
+		</td></tr>
+		<tr><td valign="top"><b>d)</b></td><td><b>Off-Topic Public Statement</b><br>
+		Religious or political public statements or other public statements which are not related to the topic of the used channel or board.
+		</td></tr>
+		<tr><td valign="top"><b>e)</b></td><td><b>Violating Language Restriction</b><br>
+		Non-English statements in boards and channels where the use of English is explicitly required.
+		</td></tr>
+		<tr><td valign="top"><b>f)</b></td><td><b>Disclosing Personal Data of Others</b><br>
+		Disclosing personal data of other people.
+		</td></tr>
+		<tr><td valign="top"><b>g)</b></td><td><b>Supporting Rule Violation</b><br>
+		Statements that support, incite, announce or imply a violation of the {{ config['lua']['serverName'] }} Rules.
+		</td></tr>
+		</tbody></table></td></tr>
+		<tr><td colspan="2">&nbsp;</td></tr>
+		<tr><td><b>3.</b></td><td><b>Cheating</b></td></tr>
+		<tr><td></td><td><table border="0" cellpadding="0" cellspacing="3" width="100%">
+		<tbody><tr><td valign="top"><b>a)</b></td><td><b>Bug Abuse</b><br>
+		Exploiting obvious errors of the game or any other part of {{ config['lua']['serverName'] }}'s services.
+		</td></tr>
+		<tr><td valign="top"><b>b)</b></td><td><b>Using Unofficial Software to Play</b><br>
+		Manipulating the official client program or using additional software to play the game.
+		</td></tr>
+		</tbody></table></td></tr>
+		<tr><td colspan="2">&nbsp;</td></tr>
+		<tr><td><b>4.</b></td><td><b>{{ config['lua']['serverName'] }}</b></td></tr>
+		<tr><td></td><td><table border="0" cellpadding="0" cellspacing="3" width="100%">
+		<tbody><tr><td valign="top"><b>a)</b></td><td><b>Pretending to be {{ config['lua']['serverName'] }}</b><br>
+		Pretending to be a representative of {{ config['lua']['serverName'] }} or to have their legitimation or powers.
+		</td></tr>
+		<tr><td valign="top"><b>b)</b></td><td><b>Slandering or Agitating against {{ config['lua']['serverName'] }}</b><br>
+		Publishing clearly wrong information about or calling a boycott against {{ config['lua']['serverName'] }} or its services.
+		</td></tr>
+		<tr><td valign="top"><b>c)</b></td><td><b>False Information to {{ config['lua']['serverName'] }}</b><br>
+		Intentionally giving wrong or misleading information to {{ config['lua']['serverName'] }} in reports about rule violations, complaints, bug reports or support requests.
+		</td></tr>
+		</tbody></table></td></tr>
+		<tr><td colspan="2">&nbsp;</td></tr>
+		<tr><td><b>5.</b></td><td><b>Legal Issues</b></td></tr>
+		<tr><td></td><td><table border="0" cellpadding="0" cellspacing="3" width="100%">
+		<tbody><tr><td valign="top"><b>a)</b></td><td><b>Hacking</b><br>
+		Stealing other players' account or personal data.
+		</td></tr>
+		<tr><td valign="top"><b>b)</b></td><td><b>Attacking {{ config['lua']['serverName'] }} Service</b><br>
+		Attacking, disrupting or damaging the operation of any {{ config['lua']['serverName'] }} server, the game or any other part of {{ config['lua']['serverName'] }}'s services.
+		</td></tr>
+		<tr><td valign="top"><b>c)</b></td><td><b>Violating Law or Regulations</b><br>
+		Violating any applicable law, the {{ config['lua']['serverName'] }} Service Agreement or rights of third parties.
+		</td></tr>
+		</tbody></table></td></tr>
+		<tr><td colspan="2">&nbsp;</td></tr>
+		<tr><td><b>6.</b></td><td><b>Community Behavior & Prohibited Activities</b></td></tr>
+		<tr><td></td><td><table border="0" cellpadding="0" cellspacing="3" width="100%">
+		<tbody><tr><td valign="top"><b>a)</b></td><td><b>Disrespectful Behavior</b><br>
+		Any form of disrespect, harassment, insults, or offensive behavior towards other players, staff members, or the community is strictly prohibited. This includes but is not limited to: verbal abuse, threats, discrimination, or any behavior that creates a hostile environment.
+		</td></tr>
+		<tr><td valign="top"><b>b)</b></td><td><b>Inappropriate Language in WhatsApp Groups</b><br>
+		Profanity, vulgar language, offensive jokes, or any inappropriate content in official WhatsApp groups or any community channels is not tolerated. Maintain a respectful and friendly atmosphere.
+		</td></tr>
+		<tr><td valign="top"><b>c)</b></td><td><b>Abuse of Power or Exploitation</b><br>
+		Abusing game mechanics, exploiting bugs, using unfair advantages, or taking advantage of other players is strictly forbidden. This includes scamming, tricking, or deceiving other players.
+		</td></tr>
+		<tr><td valign="top"><b>d)</b></td><td><b>Hacking, Account Theft, or Unauthorized Access</b><br>
+		Any attempt to hack, steal accounts, access unauthorized areas, use cheats, bots, or any third-party software that gives unfair advantages is strictly prohibited and will result in permanent ban.
+		</td></tr>
+		<tr><td valign="top"><b>e)</b></td><td><b>Real Money Trading (RMT) - STRICTLY PROHIBITED</b><br>
+		<strong style="color: #8b0000;">Selling or buying game items, characters, accounts, Tibia Coins, cryptocurrencies, bank transfers, mobile recharges, or items/coins from other games for real money is absolutely forbidden.</strong> This includes any form of commercial transaction involving real-world currency. Violators will be permanently banned without warning.
+		</td></tr>
+		</tbody></table></td></tr>
+		<tr><td colspan="2">&nbsp;</td></tr>
+		</tbody></table></td><td width="15"></td></tr></tbody></table><br>
+		<p><strong style="color: #8b0000;">⚔ Sanctions ⚔</strong></p>
+		Violating or attempting to violate the {{ config['lua']['serverName'] }} Rules may lead to a temporary suspension of characters and accounts. In severe cases the removal or modification of character skills, attributes and belongings, as well as the permanent removal of characters and accounts without any compensation may be considered. The sanction is based on the seriousness of the rule violation and the previous record of the player. It is determined at the sole discretion of {{ config['lua']['serverName'] }} and can be imposed without any previous warning.<br><br>
+		<strong>These rules may be changed at any time. All changes will be announced on the official website.</strong>
+		</td></tr> </tbody></table> </div> </td> </tr> </tbody></table>
+	</div>
+</div>
+    </div>
+
+    <div id="content2" style="display: none;">
+<div class="BoxContent" style="background-image:url({{ template_path }}/images/global/content/scroll.gif);">
+  <div class="TableContainer">
+    <div class="CaptionContainer">
+      <div class="CaptionInnerContainer">
+        <span class="CaptionEdgeLeftTop" style="background-image:url({{ template_path }}/images/global/content/box-frame-edge.gif);"></span>
+        <span class="CaptionEdgeRightTop" style="background-image:url({{ template_path }}/images/global/content/box-frame-edge.gif);"></span>
+        <span class="CaptionBorderTop" style="background-image:url({{ template_path }}/images/global/content/table-headline-border.gif);"></span>
+        <span class="CaptionVerticalLeft" style="background-image:url({{ template_path }}/images/global/content/box-frame-vertical.gif);"></span>
+        <div class="Text">Reglas del Servidor</div>
+        <span class="CaptionVerticalRight" style="background-image:url({{ template_path }}/images/global/content/box-frame-vertical.gif);"></span>
+        <span class="CaptionBorderBottom" style="background-image:url({{ template_path }}/images/global/content/table-headline-border.gif);"></span>
+        <span class="CaptionEdgeLeftBottom" style="background-image:url({{ template_path }}/images/global/content/box-frame-edge.gif);"></span>
+        <span class="CaptionEdgeRightBottom" style="background-image:url({{ template_path }}/images/global/content/box-frame-edge.gif);"></span>
+      </div>
+    </div>
+    <table class="Table1" cellpadding="0" cellspacing="0">
+      <tbody>
+        <tr>
+          <td>
+            <div class="InnerTableContainer" style="max-width: unset;">
+              <table style="width:100%;">
+                <tbody>
+                  <tr>
+                    <td>
+                      <h2 style="color: #8b0000; text-shadow: 0 0 5px rgba(255, 0, 0, 0.5);">⚔ Bienvenido a {{ config['lua']['serverName'] }} ⚔</h2>
+                      <p><strong>{{ config['lua']['serverName'] }}</strong> es un juego de rol online en el que miles de jugadores de todo el mundo se reúnen diariamente. Para garantizar que el juego sea divertido para todos, {{ config['lua']['serverName'] }} espera que todos los jugadores se comporten de manera razonable y respetuosa.</p>
+                      
+                      <h3 style="color: #8b0000; margin-top: 20px;">🩸 Sistema de Donaciones 🩸</h3>
+                      <p style="background: rgba(139, 0, 0, 0.1); padding: 15px; border-left: 3px solid #8b0000; border-radius: 5px;">
+                        <strong>Aviso Importante:</strong> Nuestro sistema de donaciones es una <strong>contribución voluntaria</strong> de los jugadores que desean apoyar el desarrollo y mantenimiento del servidor. <strong>No estamos vendiendo</strong> ningún producto o servicio, y <strong>no estamos comprometidos</strong> a proporcionar nada a cambio. Sin embargo, como muestra de agradecimiento por tu generoso apoyo, ofrecemos <strong>regalos y recompensas</strong> a quienes eligen donar. Estos regalos son nuestra forma de agradecerte por ayudarnos a mantener el servidor funcionando y mejorando. Tus donaciones nos ayudan a cubrir los costos del servidor, desarrollo y mejoras para mejorar tu experiencia de juego.
+                      </p>
+                      
+                      <h3 style="color: #8b0000; margin-top: 20px;">⚔ Reglas del Servidor ⚔</h3>
+                      <p>{{ config['lua']['serverName'] }} se reserva el derecho de detener comportamientos destructivos en el juego, en el sitio web oficial, en grupos de WhatsApp, o en cualquier otra parte de los servicios de {{ config['lua']['serverName'] }}. Dichos comportamientos incluyen, pero no se limitan a, las siguientes infracciones:<br><br>
+                      <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                        <tbody>
+                          <tr>
+                            <td width="15"></td>
+                            <td>
+                              <table border="0" cellpadding="0" cellspacing="2" width="100%">
+                                <tbody>
+                                  <tr>
+                                    <td><b>1.</b></td>
+                                    <td><b>Nombres</b></td>
+                                  </tr>
+                                  <tr>
+                                    <td></td>
+                                    <td>
+                                      <table border="0" cellpadding="0" cellspacing="3" width="100%">
+                                        <tbody>
+                                          <tr>
+                                            <td valign="top"><b>a)</b></td>
+                                            <td><b>Nombre Ofensivo</b><br>
+                                              Nombres que son insultantes, racistas, sexualmente relacionados, relacionados con drogas, acosadores o generalmente objetables.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>b)</b></td>
+                                            <td><b>Nombre con Publicidad Prohibida</b><br>
+                                              Nombres que publicitan marcas, productos o servicios de terceros, contenido que no está relacionado con el juego o intercambios por dinero real.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>c)</b></td>
+                                            <td><b>Nombre Inadecuado</b><br>
+                                              Nombres que expresan puntos de vista religiosos o políticos.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>d)</b></td>
+                                            <td><b>Nombre que Apoya Violación de Reglas</b><br>
+                                              Nombres que apoyan, incitan, anuncian o implican una violación de las Reglas de {{ config['lua']['serverName'] }}.
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr><td colspan="2">&nbsp;</td></tr>
+                                  <tr>
+                                    <td><b>2.</b></td>
+                                    <td><b>Declaraciones</b></td>
+                                  </tr>
+                                  <tr>
+                                    <td></td>
+                                    <td>
+                                      <table border="0" cellpadding="0" cellspacing="3" width="100%">
+                                        <tbody>
+                                          <tr>
+                                            <td valign="top"><b>a)</b></td>
+                                            <td><b>Declaración Ofensiva</b><br>
+                                              Declaraciones insultantes, racistas, sexualmente relacionadas, relacionadas con drogas, acosadoras o generalmente objetables.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>b)</b></td>
+                                            <td><b>Spam</b><br>
+                                              Repetición excesiva de declaraciones idénticas o similares o uso de texto mal formateado o sin sentido.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>c)</b></td>
+                                            <td><b>Publicidad Prohibida</b><br>
+                                              Publicitar marcas, productos o servicios de terceros, contenido que no está relacionado con el juego o intercambios por dinero real.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>d)</b></td>
+                                            <td><b>Declaración Pública Fuera de Tema</b><br>
+                                              Declaraciones públicas religiosas o políticas u otras declaraciones públicas que no están relacionadas con el tema del canal o tablero utilizado.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>e)</b></td>
+                                            <td><b>Violar Restricción de Idioma</b><br>
+                                              Declaraciones no en español en tableros y canales donde el uso del español es explícitamente requerido.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>f)</b></td>
+                                            <td><b>Revelar Datos Personales de Otros</b><br>
+                                              Revelar datos personales de otras personas.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>g)</b></td>
+                                            <td><b>Apoyar Violación de Reglas</b><br>
+                                              Declaraciones que apoyan, incitan, anuncian o implican una violación de las Reglas de {{ config['lua']['serverName'] }}.
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr><td colspan="2">&nbsp;</td></tr>
+                                  <tr>
+                                    <td><b>3.</b></td>
+                                    <td><b>Trampas</b></td>
+                                  </tr>
+                                  <tr>
+                                    <td></td>
+                                    <td>
+                                      <table border="0" cellpadding="0" cellspacing="3" width="100%">
+                                        <tbody>
+                                          <tr>
+                                            <td valign="top"><b>a)</b></td>
+                                            <td><b>Abuso de Bugs</b><br>
+                                              Explotar errores obvios del juego o cualquier otra parte de los servicios de {{ config['lua']['serverName'] }}.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>b)</b></td>
+                                            <td><b>Usar Software No Oficial para Jugar</b><br>
+                                              Manipular el programa cliente oficial o usar software adicional para jugar el juego.
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr><td colspan="2">&nbsp;</td></tr>
+                                  <tr>
+                                    <td><b>4.</b></td>
+                                    <td><b>{{ config['lua']['serverName'] }}</b></td>
+                                  </tr>
+                                  <tr>
+                                    <td></td>
+                                    <td>
+                                      <table border="0" cellpadding="0" cellspacing="3" width="100%">
+                                        <tbody>
+                                          <tr>
+                                            <td valign="top"><b>a)</b></td>
+                                            <td><b>Fingir ser {{ config['lua']['serverName'] }}</b><br>
+                                              Fingir ser un representante de {{ config['lua']['serverName'] }} o tener su legitimación o poderes.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>b)</b></td>
+                                            <td><b>Difamar o Agitar contra {{ config['lua']['serverName'] }}</b><br>
+                                              Publicar información claramente incorrecta sobre o convocar un boicot contra {{ config['lua']['serverName'] }} o sus servicios.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>c)</b></td>
+                                            <td><b>Información Falsa a {{ config['lua']['serverName'] }}</b><br>
+                                              Dar intencionalmente información errónea o engañosa a {{ config['lua']['serverName'] }} en reportes sobre violaciones de reglas, quejas, reportes de bugs o solicitudes de soporte.
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr><td colspan="2">&nbsp;</td></tr>
+                                  <tr>
+                                    <td><b>5.</b></td>
+                                    <td><b>Asuntos Legales</b></td>
+                                  </tr>
+                                  <tr>
+                                    <td></td>
+                                    <td>
+                                      <table border="0" cellpadding="0" cellspacing="3" width="100%">
+                                        <tbody>
+                                          <tr>
+                                            <td valign="top"><b>a)</b></td>
+                                            <td><b>Hackeo</b><br>
+                                              Robar la cuenta o datos personales de otros jugadores.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>b)</b></td>
+                                            <td><b>Atacar el Servicio de {{ config['lua']['serverName'] }}</b><br>
+                                              Atacar, interrumpir o dañar la operación de cualquier servidor de {{ config['lua']['serverName'] }}, el juego o cualquier otra parte de los servicios de {{ config['lua']['serverName'] }}.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>c)</b></td>
+                                            <td><b>Violar Ley o Regulaciones</b><br>
+                                              Violar cualquier ley aplicable, el Acuerdo de Servicio de {{ config['lua']['serverName'] }} o derechos de terceros.
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr><td colspan="2">&nbsp;</td></tr>
+                                  <tr>
+                                    <td><b>6.</b></td>
+                                    <td><b>Comportamiento en la Comunidad y Actividades Prohibidas</b></td>
+                                  </tr>
+                                  <tr>
+                                    <td></td>
+                                    <td>
+                                      <table border="0" cellpadding="0" cellspacing="3" width="100%">
+                                        <tbody>
+                                          <tr>
+                                            <td valign="top"><b>a)</b></td>
+                                            <td><b>Comportamiento Irrespetuoso</b><br>
+                                              Cualquier forma de falta de respeto, acoso, insultos o comportamiento ofensivo hacia otros jugadores, miembros del personal o la comunidad está estrictamente prohibido. Esto incluye pero no se limita a: abuso verbal, amenazas, discriminación o cualquier comportamiento que cree un ambiente hostil.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>b)</b></td>
+                                            <td><b>Lenguaje Inapropiado en Grupos de WhatsApp</b><br>
+                                              No se tolera lenguaje soez, vulgar, chistes ofensivos o cualquier contenido inapropiado en grupos oficiales de WhatsApp o cualquier canal de la comunidad. Mantén una atmósfera respetuosa y amigable.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>c)</b></td>
+                                            <td><b>Abuso de Poder o Explotación</b><br>
+                                              Abusar de las mecánicas del juego, explotar bugs, usar ventajas injustas o aprovecharse de otros jugadores está estrictamente prohibido. Esto incluye estafar, engañar o defraudar a otros jugadores.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>d)</b></td>
+                                            <td><b>Hackeo, Robo de Cuentas o Acceso No Autorizado</b><br>
+                                              Cualquier intento de hackear, robar cuentas, acceder a áreas no autorizadas, usar cheats, bots o cualquier software de terceros que otorgue ventajas injustas está estrictamente prohibido y resultará en ban permanente.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>e)</b></td>
+                                            <td><b>Comercio con Dinero Real (RMT) - ESTRICTAMENTE PROHIBIDO</b><br>
+                                              <strong style="color: #8b0000;">Vender o comprar objetos del juego, personajes, cuentas, Tibia Coins, criptomonedas, transferencias bancarias, recargas móviles, o objetos/monedas de otros juegos por dinero real está absolutamente prohibido.</strong> Esto incluye cualquier forma de transacción comercial que involucre moneda del mundo real. Los infractores serán baneados permanentemente sin advertencia.
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr><td colspan="2">&nbsp;</td></tr>
+                                </tbody>
+                              </table>
+                            </td>
+                            <td width="15"></td>
+                          </tr>
+                        </tbody>
+                      </table><br>
+                      <p><strong style="color: #8b0000;">⚔ Sanciones ⚔</strong></p>
+                      Violar o intentar violar las Reglas de {{ config['lua']['serverName'] }} puede llevar a una suspensión temporal de personajes y cuentas. En casos graves, la eliminación o modificación de habilidades, atributos y pertenencias del personaje, así como la eliminación permanente de personajes y cuentas sin ninguna compensación, puede ser considerada. La sanción se basa en la gravedad de la violación de reglas y el historial anterior del jugador. Es determinada a la sola discreción de {{ config['lua']['serverName'] }} y puede ser impuesta sin ninguna advertencia previa.<br><br>
+                      <strong>Estas reglas pueden ser cambiadas en cualquier momento. Todos los cambios serán anunciados en el sitio web oficial.</strong>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+    </div>
+
+    <div id="content3" style="display: none;">
+<div class="BoxContent" style="background-image:url({{ template_path }}/images/global/content/scroll.gif);">
+  <div class="TableContainer">
+    <div class="CaptionContainer">
+      <div class="CaptionInnerContainer">
+        <span class="CaptionEdgeLeftTop" style="background-image:url({{ template_path }}/images/global/content/box-frame-edge.gif);"></span>
+        <span class="CaptionEdgeRightTop" style="background-image:url({{ template_path }}/images/global/content/box-frame-edge.gif);"></span>
+        <span class="CaptionBorderTop" style="background-image:url({{ template_path }}/images/global/content/table-headline-border.gif);"></span>
+        <span class="CaptionVerticalLeft" style="background-image:url({{ template_path }}/images/global/content/box-frame-vertical.gif);"></span>
+        <div class="Text">Regras</div>
+        <span class="CaptionVerticalRight" style="background-image:url({{ template_path }}/images/global/content/box-frame-vertical.gif);"></span>
+        <span class="CaptionBorderBottom" style="background-image:url({{ template_path }}/images/global/content/table-headline-border.gif);"></span>
+        <span class="CaptionEdgeLeftBottom" style="background-image:url({{ template_path }}/images/global/content/box-frame-edge.gif);"></span>
+        <span class="CaptionEdgeRightBottom" style="background-image:url({{ template_path }}/images/global/content/box-frame-edge.gif);"></span>
+      </div>
+    </div>
+    <table class="Table1" cellpadding="0" cellspacing="0">
+      <tbody>
+        <tr>
+          <td>
+            <div class="InnerTableContainer" style="max-width: unset;">
+              <table style="width:100%;">
+                <tbody>
+                  <tr>
+                    <td>
+                      <h2 style="color: #8b0000; text-shadow: 0 0 5px rgba(255, 0, 0, 0.5);">⚔ Bem-vindo ao {{ config['lua']['serverName'] }} ⚔</h2>
+                      <p><strong>{{ config['lua']['serverName'] }}</strong> é um jogo de interpretação de personagens online no qual milhares de jogadores do mundo todo se encontram diariamente. Para garantir que o jogo seja divertido para todos, o {{ config['lua']['serverName'] }} espera que todos os jogadores se comportem de maneira razoável e respeitosa.</p>
+                      
+                      <h3 style="color: #8b0000; margin-top: 20px;">🩸 Sistema de Doações 🩸</h3>
+                      <p style="background: rgba(139, 0, 0, 0.1); padding: 15px; border-left: 3px solid #8b0000; border-radius: 5px;">
+                        <strong>Aviso Importante:</strong> Nosso sistema de doações é uma <strong>contribuição voluntária</strong> de jogadores que desejam apoiar o desenvolvimento e manutenção do servidor. <strong>Não estamos vendendo</strong> nenhum produto ou serviço, e <strong>não estamos comprometidos</strong> a fornecer nada em troca. No entanto, como um gesto de apreciação pelo seu generoso apoio, oferecemos <strong>presentes e recompensas</strong> àqueles que escolhem doar. Estes presentes são nossa forma de agradecer por nos ajudar a manter o servidor funcionando e melhorando. Suas doações nos ajudam a cobrir os custos do servidor, desenvolvimento e melhorias para aprimorar sua experiência de jogo.
+                      </p>
+                      
+                      <h3 style="color: #8b0000; margin-top: 20px;">⚔ Regras do Servidor ⚔</h3>
+                      <p>O(a) {{ config['lua']['serverName'] }} reserva o direito de interromper comportamentos destrutivos no jogo, no site oficial, em grupos de WhatsApp, ou em qualquer outra parte dos serviços oferecidos. Tais comportamentos incluem, mas não se limitam aos seguintes delitos:<br><br>
+                      <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                        <tbody>
+                          <tr>
+                            <td width="15"></td>
+                            <td>
+                              <table border="0" cellpadding="0" cellspacing="2" width="100%">
+                                <tbody>
+                                  <tr>
+                                    <td><b>1.</b></td>
+                                    <td><b>Nomes</b></td>
+                                  </tr>
+                                  <tr>
+                                    <td></td>
+                                    <td>
+                                      <table border="0" cellpadding="0" cellspacing="3" width="100%">
+                                        <tbody>
+                                          <tr>
+                                            <td valign="top"><b>a)</b></td>
+                                            <td><b>Nome Ofensivo</b><br>
+                                              Nomes que sao insultuosos, racistas, sexualmente explicitos, relacionados a drogas, hostis ou geralmente objetaveis.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>b)</b></td>
+                                            <td><b>Nome com Publicidade Proibida</b><br>
+                                              Nomes que fazem publicidade de marcas, produtos ou servicos de terceiros, conteudo que nao esta relacionado ao jogo ou negociacoes com dinheiro real.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>c)</b></td>
+                                            <td><b>Nome Inadequado</b><br>
+                                              Nomes que expressam visoes religiosas ou politicas.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>d)</b></td>
+                                            <td><b>Nome Apoiando Violacao de Regras</b><br>
+                                              Nomes que apoiam, incitam, anunciam ou implicam uma violacao das Regras do Servidor.
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr><td colspan="2">&nbsp;</td></tr>
+                                  <tr>
+                                    <td><b>2.</b></td>
+                                    <td><b>Declaracoes</b></td>
+                                  </tr>
+                                  <tr>
+                                    <td></td>
+                                    <td>
+                                      <table border="0" cellpadding="0" cellspacing="3" width="100%">
+                                        <tbody>
+                                          <tr>
+                                            <td valign="top"><b>a)</b></td>
+                                            <td><b>Declaracao Ofensiva</b><br>
+                                              Declaracoes insultuosas, racistas, sexualmente explicitas, relacionadas a drogas, hostis ou geralmente objetaveis.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>b)</b></td>
+                                            <td><b>Spam</b><br>
+                                              Repeticao excessiva de declaracoes identicas ou semelhantes ou uso de texto mal formatado ou sem sentido.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>c)</b></td>
+                                            <td><b>Publicidade Proibida</b><br>
+                                              Publicidade de marcas, produtos ou servicos de terceiros, conteudo que nao esta relacionado ao jogo ou negociacoes com dinheiro real.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>d)</b></td>
+                                            <td><b>Declaracao Publica Fora do Topico</b><br>
+                                              Declaracoes publicas religiosas ou politicas ou outras declaracoes publicas que nao estao relacionadas ao topico do canal ou quadro utilizado.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>e)</b></td>
+                                            <td><b>Violacao da Restricao de Idioma</b><br>
+                                              Declaracoes nao em portugues em quadros e canais onde o uso do portugues e explicitamente exigido
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>f)</b></td>
+                                            <td><b>Divulgar Dados Pessoais de Outros</b><br>
+                                              Divulgar dados pessoais de outras pessoas.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>g)</b></td>
+                                            <td><b>Apoiar Violacao de Regras</b><br>
+                                              Declaracoes que apoiam, incitam, anunciam ou implicam uma violacao das Regras do {{ config['lua']['serverName'] }}.
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr><td colspan="2">&nbsp;</td></tr>
+                                  <tr>
+                                    <td><b>3.</b></td>
+                                    <td><b>Fraude</b></td>
+                                  </tr>
+                                  <tr>
+                                    <td></td>
+                                    <td>
+                                      <table border="0" cellpadding="0" cellspacing="3" width="100%">
+                                        <tbody>
+                                          <tr>
+                                            <td valign="top"><b>a)</b></td>
+                                            <td><b>Exploracao de Bugs</b><br>
+                                              Explorar erros obvios do jogo ou de qualquer outra parte dos servicos do(a) {{ config['lua']['serverName'] }}.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>b)</b></td>
+                                            <td><b>Uso de Software Nao Oficial para Jogar</b><br>
+                                              Manipular o programa cliente oficial ou usar software adicional para jogar o jogo.
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr><td colspan="2">&nbsp;</td></tr>
+                                  <tr>
+                                    <td><b>4.</b></td>
+                                    <td><b>{{ config['lua']['serverName'] }}</b></td>
+                                  </tr>
+                                  <tr>
+                                    <td></td>
+                                    <td>
+                                      <table border="0" cellpadding="0" cellspacing="3" width="100%">
+                                        <tbody>
+                                          <tr>
+                                            <td valign="top"><b>a)</b></td>
+                                            <td><b>Fingir ser {{ config['lua']['serverName'] }}</b><br>
+                                              Fingir ser um representante do(a) {{ config['lua']['serverName'] }} ou ter sua legitimacao ou poderes.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>b)</b></td>
+                                            <td><b>Difamar ou Agitar Contra o(a) {{ config['lua']['serverName'] }}</b><br>
+                                              Publicar informacoes claramente incorretas ou convocar um boicote contra o(a) {{ config['lua']['serverName'] }} ou seus servicos.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>c)</b></td>
+                                            <td><b>Fornecer Informacoes Falsas o(a) {{ config['lua']['serverName'] }}</b><br>
+                                              Dar intencionalmente informacoes erradas ou enganosas o(a) {{ config['lua']['serverName'] }} em relatorios sobre violacoes de regras, reclamacoes, relatos de bugs ou solicitacoes de suporte.
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr><td colspan="2">&nbsp;</td></tr>
+                                  <tr>
+                                    <td><b>5.</b></td>
+                                    <td><b>Questoes Legais</b></td>
+                                  </tr>
+                                  <tr>
+                                    <td></td>
+                                    <td>
+                                      <table border="0" cellpadding="0" cellspacing="3" width="100%">
+                                        <tbody>
+                                          <tr>
+                                            <td valign="top"><b>a)</b></td>
+                                            <td><b>Hackeamento</b><br>
+                                              Roubar a conta ou dados pessoais de outros jogadores.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>b)</b></td>
+                                            <td><b>Atacar o Servico do(a) {{ config['lua']['serverName'] }}</b><br>
+                                              Atacar, perturbar ou danificar a operacao de qualquer servidor do(a) {{ config['lua']['serverName'] }}, o jogo ou qualquer outra parte dos servicos do(a) {{ config['lua']['serverName'] }}.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>c)</b></td>
+                                            <td><b>Violar Leis ou Regulamentos</b><br>
+                                              Violar qualquer lei aplicavel, o Contrato de Servico do(a) {{ config['lua']['serverName'] }} ou direitos de terceiros.
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr><td colspan="2">&nbsp;</td></tr>
+                                  <tr>
+                                    <td><b>6.</b></td>
+                                    <td><b>Comportamento na Comunidade e Atividades Proibidas</b></td>
+                                  </tr>
+                                  <tr>
+                                    <td></td>
+                                    <td>
+                                      <table border="0" cellpadding="0" cellspacing="3" width="100%">
+                                        <tbody>
+                                          <tr>
+                                            <td valign="top"><b>a)</b></td>
+                                            <td><b>Comportamento Desrespeitoso</b><br>
+                                              Qualquer forma de desrespeito, assédio, insultos ou comportamento ofensivo em relação a outros jogadores, membros da equipe ou à comunidade é estritamente proibido. Isso inclui, mas não se limita a: abuso verbal, ameaças, discriminação ou qualquer comportamento que crie um ambiente hostil.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>b)</b></td>
+                                            <td><b>Linguagem Inadequada em Grupos do WhatsApp</b><br>
+                                              Palavrões, linguagem vulgar, piadas ofensivas ou qualquer conteúdo inadequado em grupos oficiais do WhatsApp ou qualquer canal da comunidade não é tolerado. Mantenha uma atmosfera respeitosa e amigável.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>c)</b></td>
+                                            <td><b>Abuso de Poder ou Exploração</b><br>
+                                              Abusar de mecânicas do jogo, explorar bugs, usar vantagens injustas ou se aproveitar de outros jogadores é estritamente proibido. Isso inclui enganar, trapacear ou fraudar outros jogadores.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>d)</b></td>
+                                            <td><b>Hackeamento, Roubo de Contas ou Acesso Não Autorizado</b><br>
+                                              Qualquer tentativa de hackear, roubar contas, acessar áreas não autorizadas, usar cheats, bots ou qualquer software de terceiros que dê vantagens injustas é estritamente proibido e resultará em banimento permanente.
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td valign="top"><b>e)</b></td>
+                                            <td><b>Comércio com Dinheiro Real (RMT) - ESTRITAMENTE PROIBIDO</b><br>
+                                              <strong style="color: #8b0000;">Vender ou comprar itens do jogo, personagens, contas, Tibia Coins, criptomoedas, transferências bancárias, recargas móveis, ou itens/moedas de outros jogos por dinheiro real é absolutamente proibido.</strong> Isso inclui qualquer forma de transação comercial envolvendo moeda do mundo real. Infratores serão banidos permanentemente sem aviso.
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr><td colspan="2">&nbsp;</td></tr>
+                                </tbody>
+                              </table>
+                            </td>
+                            <td width="15"></td>
+                          </tr>
+                        </tbody>
+                      </table><br>
+                      <p><strong style="color: #8b0000;">⚔ Sanções ⚔</strong></p>
+                      Violar ou tentar violar as Regras do(a) {{ config['lua']['serverName'] }} pode levar a uma suspensão temporária de personagens e contas. Em casos graves, a remoção ou modificação das habilidades, atributos e pertences do personagem, assim como a remoção permanente de personagens e contas sem qualquer compensação, pode ser considerada. A sanção é baseada na gravidade da violação das regras e no histórico anterior do jogador. É determinada a critério exclusivo do(a) {{ config['lua']['serverName'] }} e pode ser imposta sem aviso prévio.<br><br>
+                      <strong>Essas regras podem ser alteradas a qualquer momento. Todas as alterações serão anunciadas no site oficial.</strong>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+    </div>
+
+    <script>
+        function changeOption() {
+            var optionSelect = document.getElementById("option-select");
+            var selectedOption = optionSelect.options[optionSelect.selectedIndex].value;
+
+            // Exiba o conteúdo correspondente com base na opção selecionada
+            document.getElementById("content1").style.display = "none";
+            document.getElementById("content2").style.display = "none";
+            document.getElementById("content3").style.display = "none";
+            
+			if (selectedOption === "1") {
+                document.getElementById("content1").style.display = "block";
+            } else if (selectedOption === "2") {
+                document.getElementById("content2").style.display = "block";
+            } else if (selectedOption === "3") {
+                document.getElementById("content3").style.display = "block";
+            }
+        }
+    </script>
+</div>
